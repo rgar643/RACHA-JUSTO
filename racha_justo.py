@@ -201,6 +201,6 @@ with acerto:
 with st.expander("📲 Como instalar no celular"):
     st.markdown(
         "Se abriu pelo Instagram ou TikTok, primeiro escolha **abrir no navegador**.\n\n"
-        "**Android (Chrome):** toque nos três pontinhos e em **Adicionar à tela inicial**.\n\n"
-        "**iPhone (Safari):** toque em compartilhar e em **Adicionar à Tela de Início**."
+        "**Android (Chrome):** toque nos três pontinhos, role o menu e escolha **Instalar e criar atalho** (ou **Adicionar à tela inicial**).\n\n"
+        "**iPhone (Safari):** toque em compartilhar (pode estar dentro do ⋯) e em **Adicionar à Tela de Início**."
     )
