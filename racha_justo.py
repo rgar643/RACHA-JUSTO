@@ -197,3 +197,10 @@ with acerto:
         st.link_button("Mandar no WhatsApp", "https://wa.me/?text=" + quote("\n".join(mensagem)),
                        type="primary", width="stretch")
         st.button("Começar de novo", on_click=limpar, width="stretch")
+
+with st.expander("📲 Como instalar no celular"):
+    st.markdown(
+        "Se abriu pelo Instagram ou TikTok, primeiro escolha **abrir no navegador**.\n\n"
+        "**Android (Chrome):** toque nos três pontinhos e em **Adicionar à tela inicial**.\n\n"
+        "**iPhone (Safari):** toque em compartilhar e em **Adicionar à Tela de Início**."
+    )
